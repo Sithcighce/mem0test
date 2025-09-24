@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.mem0/
+.mem0_cache/
+
+conversations.json
+preloaded_state.json
+temp_state.json
+api
+
